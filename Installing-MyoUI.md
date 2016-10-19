@@ -1,5 +1,3 @@
-# Installing MyoUI
-
 You can install MyoUI as a node package.
 ```
 npm install --save myoui
