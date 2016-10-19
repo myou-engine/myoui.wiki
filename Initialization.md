@@ -11,7 +11,7 @@ require 'myoui/default_animations'
 ui = new MyoUI
 ```
 
-## Initializing MyoUI using the custom theme.
+## Initializing MyoUI using a custom theme.
 ```coffee-script
 {MyoUI, Theme, mixins, css_utils, react_utils} = require 'myoui'
 
