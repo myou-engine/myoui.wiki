@@ -1,3 +1,4 @@
+# Basic UI Elements
 ## Button
 ```coffee-script
 button_props =
@@ -205,3 +206,9 @@ splitter_props =
     label: 'string'
         # it could be a string or null
 ```
+
+# Menus
+ _It will be added soon_
+
+# Basic editor
+_It be added soon_
