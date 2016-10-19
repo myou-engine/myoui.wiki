@@ -4,7 +4,7 @@ A UI element instance is an object which contains a react component ```element.u
 
 When you use the react component in your render function, you should pass as component properties the settings required by the element type.
 
-You can consult here the [[data models reference|https://github.com/myou-engine/myoui/wiki/Data-models-reference]].
+You can consult here the [[data models reference]].
 
 I will add more details in the future, but there is a simple example auto-explained about how to render a MyoUI element.
 
