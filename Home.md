@@ -1,6 +1,4 @@
 
-# MyoUI
-
 ## Introduction
 
 MyoUI is a __basic UI elements__ library which you can use it to _make your own user interface_.
