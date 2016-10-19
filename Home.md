@@ -11,42 +11,6 @@ MyoUI is based on __React__ and you can use this library requiring it in your pr
 
 The theme rules are defined in myoui.Theme and the style mixins are defined in myoui.mixins. You can use its rules directly in the "style" property in your components. __The default theme can be easily modified, replaced or extended__ by your custom theme using some tools included in the library.
 
-## Usage
-All the code used in the examples has been written in coffee-script.
-
-### Initializing MyoUI with the default theme.
-```coffee-script
-{MyoUI, Theme, mixins, css_utils, react_utils} = require 'myoui'
-
-# adding default css code to the document (optional)
-require 'myoui/default_fonts'
-require 'myoui/default_animations'
-
-# Creating a MyoUI instance with the default theme
-ui = new MyoUI
-```
-
-### Initializing MyoUI with a custom theme.
-```coffee-script
-{MyoUI, Theme, mixins, css_utils, react_utils} = require 'myoui'
-
-# adding default css code to the document (optional)
-require 'myoui/default_fonts'
-require 'myoui/default_animations'
-
-# Creating custom theme extending the default theme.
-class CustomTheme extends Theme
-    constructor: ->
-        # Modifying a default property
-        @colors.light = '#eaeaea'
-
-        # Extending the theme
-        @my_custom_property = '24px'
-            
-# Creating a myoui instance
-ui = new MyoUI new CustomTheme
-```
-
 #### Adding a custom CSS
 
 In this example we will add a css wich contains custom fonts and animations instead of using default_fonts and default animations.
