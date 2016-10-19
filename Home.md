@@ -3,7 +3,8 @@
 
 ## Introduction
 
-MyoUI is a __basic UI elements__ library and you can use it to make your own user interface.
+MyoUI is a __basic UI elements__ library which you can use it to __make your own user interface__.
+
 MyoUI is currently used in the [Myou Editor](https://github.com/myou-engine/myou-editor). 
 This library was created as a part of Myou Editor, but we moved it to an independent repository to use it on any other project.
 
