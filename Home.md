@@ -11,13 +11,8 @@ MyoUI is based on React and you can use this library requiring it in your projec
 
 The theme rules are defined in myoui.Theme and the style mixins are defined in myoui.mixins. You can use its rules directly in the "style" property in your components. The default theme can be easily modified, replaced or extended by your custom theme using some tools included in the library.
 
------
 ## Usage
 All the code used in the examples has been written in coffee-script.
-### Install the package
-```
-npm install --save myoui
-```
 
 ### Initializing MyoUI with the default theme.
 ```coffee-script
