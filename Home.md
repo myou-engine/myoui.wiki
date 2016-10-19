@@ -9,34 +9,6 @@ MyoUI is based on __React__ and you can use this library requiring it in your pr
 
 The theme rules are defined in myoui.Theme and the style mixins are defined in myoui.mixins. You can use its rules directly in the "style" property in your components. __The default theme can be easily modified, replaced or extended__ by your custom theme using some tools included in the library.
 
-#### Adding a custom CSS
-
-In this example we will add a css wich contains custom fonts and animations instead of using default_fonts and default animations.
-
-This code
-```coffee-script
-require 'myoui/default_animations'
-require 'myoui/default_fonts'
-```
-
-will be replaced by
-
-```coffee-script
-if process.browser # browser code
-    css_code = require 'raw!./css/fonts_and_animations.css'
-else # electron code
-    fs = require 'fs'
-    dirname =  __dirname.replace(/\\/g, '/')
-    css_code = fs.readFileSync dirname + '/css/fonts_and_animations.css', 'utf8'
-
-css_utils.add_css css_code
-```
-
-Where the css file will be required depending if your app is being executed
-in electron or in a browser (using webpack).
-
-Alternatively you can simply add the css files in your html or generate the css code using the css utils included in the MyoUI package.
-
 ### Rendering a MyoUI basic element (complete example)
 ```coffee-script
 {MyoUI, Theme, mixins, react_utils} = require 'myoui'
