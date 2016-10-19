@@ -11,6 +11,13 @@ The theme rules are defined in myoui.Theme and the style mixins are defined in m
 
 ## Usage
 
+You can see the details of the usage here:
+* [[Installation|https://github.com/myou-engine/myoui/wiki/Installation]]
+* [[Initialization|https://github.com/myou-engine/myoui/wiki/Initialization]]
+* [[Adding CSS files|]]
+* [[Rendering MyoUI components|]]
+* [[Data models reference|]]
+
 This is a UML diagram where you can see how to use MyoUI in you project.
 
 ![UML diagram of MyoUI usage](https://www.gliffy.com/go/share/image/sbpintcw3191i8hc3xah.png)
