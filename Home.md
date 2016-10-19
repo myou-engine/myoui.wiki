@@ -14,7 +14,7 @@ The theme rules are defined in myoui.Theme and the style mixins are defined in m
 You can see the details of the usage here:
 * [[Installation|https://github.com/myou-engine/myoui/wiki/Installation]]
 * [[Initialization|https://github.com/myou-engine/myoui/wiki/Initialization]]
-* [[Adding CSS files|]]
+* [[Adding custom CSS|https://github.com/myou-engine/myoui/wiki/Adding-custom-CSS]]
 * [[Rendering MyoUI components|]]
 * [[Data models reference|]]
 
