@@ -19,9 +19,6 @@ require 'myoui/default_animations'
 # Creating a myoui instance
 myoui = new MyoUI
 
-# Creating a button
-btn = new myoui.Button
-
 # Creating button data model
 button_data_model = 
     label: 'Button example'
@@ -29,12 +26,9 @@ button_data_model =
     onMouseUp: (event)-> alert 'Hi!'
 
 # MyoUI includes some React utils.
-{Component, React, ReactDOM} = react_utils
-# "Component" returns a radium component which will allow us 
-# to use arrays and objects combined in the same style property. 
-# You can see more info here: https://github.com/FormidableLabs/radium
+{React, ReactDOM} = react_utils
 
-main_component = Component 
+class MainComponent extends React.Component 
     render: ->
         # It will MyoUI button inside of a div.
         React.DOM.div
@@ -45,8 +39,8 @@ main_component = Component
                 width: '100vw'
                 height: '100vh'
             # btn component using button_data_model as properties.
-            btn.ui button_data_model
+            React.createElement myoui.Button, button_data_model
 
-# Rendering main_component with ReactDOM in our HTML element ```app```
-ReactDOM.render main_component(), document.getElementById('app')
+# Rendering MainComponent with ReactDOM in our HTML element ```app```
+ReactDOM.render React.createElement(MainComponent), document.getElementById('app')
 ```
